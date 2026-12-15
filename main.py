@@ -1,5 +1,7 @@
 """Fast prime factorisation of up to 128 integers below 2**62.
 
+Speed-scored entry: least CPU time wins, ties by receipt time.
+
 Reads the single input file in $MAKEFUN_INPUT_DIR (default /input) and
 writes the matching .out file in $MAKEFUN_OUTPUT_DIR (default /output).
 Line 1 of the input is N; the next N lines each hold one integer.
